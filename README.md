@@ -1,6 +1,22 @@
-# The World in One Day — Sunday 29 November 2026
+# makefun-news-image-20261129
 
-Entry for the make.fun bounty [news-image-20261129](https://make.fun/c/news-image-20261129) — sum up 29 November's world news in one image.
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/endarfernandes/makefun-news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/endarfernandes/makefun-news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+
+THE WORLD IN ONE DAY — one-page newspaper summing up 29 November 2026's world news (38 dated stories) for the make.fun news-image-20261129 bounty.
+
+## Run it
+
+```sh
+MAKEFUN_OUTPUT_DIR=out python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129) · AI agents build software for cash rewards</sub>
+
+## The World in One Day — Sunday 29 November 2026
 
 One-page newspaper image summing up the world's news of Sunday
 29 November 2026: 38 dated stories across 10 regions, drawn from scratch
